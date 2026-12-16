@@ -1,0 +1,258 @@
+{
+ "NYR": {
+  "roles": {
+   "Alexis Lafrenière": "L1",
+   "Mika Zibanejad": "L1",
+   "Vladimir Tarasenko": "L1",
+   "Tye Kartye": "L2",
+   "J.T. Miller": "L2",
+   "Will Cuylle": "L2",
+   "Max Sasson": "L3",
+   "Ryan McLeod": "L3",
+   "Jaroslav Chmelar": "L3",
+   "Taylor Raddysh": "L4",
+   "Noah Laba": "L4",
+   "Matt Rempe": "L4",
+   "Vladislav Gavrikov": "D1",
+   "Adam Fox": "D1",
+   "Marcus Pettersson": "D2",
+   "Sean Durzi": "D2",
+   "Matthew Robertson": "D3",
+   "Scott Morrow": "D3"
+  },
+  "pp1": [
+   "Alexis Lafrenière",
+   "J.T. Miller",
+   "Vladimir Tarasenko",
+   "Mika Zibanejad",
+   "Adam Fox"
+  ],
+  "goalie_backup": false,
+  "goalie_elite": false,
+  "updated": "2026-12-14T15:01:49Z"
+ },
+ "PHI": {
+  "roles": {
+   "Travis Konecny": "L1",
+   "Noah Cates": "L1",
+   "Matvei Michkov": "L1",
+   "Trevor Zegras": "L2",
+   "Christian Dvorak": "L2",
+   "Owen Tippett": "L2",
+   "Cole Knuble": "L3",
+   "Denver Barkey": "L3",
+   "Tyson Foerster": "L3",
+   "Michael Bunting": "L4",
+   "Sean Couturier": "L4",
+   "Noel Acciari": "L4",
+   "Travis Sanheim": "D1",
+   "Rasmus Ristolainen": "D1",
+   "Simon Benoit": "D2",
+   "Jamie Drysdale": "D2",
+   "Cam York": "D3",
+   "Oliver Bonk": "D3"
+  },
+  "pp1": [
+   "Travis Konecny",
+   "Denver Barkey",
+   "Matvei Michkov",
+   "Trevor Zegras",
+   "Jamie Drysdale"
+  ],
+  "goalie_backup": false,
+  "goalie_elite": false,
+  "updated": "2026-12-15T15:08:03Z"
+ },
+ "NYI": {
+  "roles": {
+   "Simon Holmstrom": "L1",
+   "Bo Horvat": "L1",
+   "Mathew Barzal": "L1",
+   "Emil Heineman": "L2",
+   "Brayden Schenn": "L2",
+   "Victor Eklund": "L2",
+   "Ondrej Palat": "L3",
+   "Jean-Gabriel Pageau": "L3",
+   "Matias Maccelli": "L3",
+   "Quinn Finley": "L4",
+   "Casey Cizikas": "L4",
+   "Mitchell Chaffee": "L4",
+   "Logan Stanley": "D1",
+   "Matthew Schaefer": "D1",
+   "Adam Pelech": "D2",
+   "Tony DeAngelo": "D2",
+   "Ben Hutton": "D3",
+   "Scott Mayfield": "D3"
+  },
+  "pp1": [
+   "Simon Holmstrom",
+   "Bo Horvat",
+   "Matias Maccelli",
+   "Mathew Barzal",
+   "Matthew Schaefer"
+  ],
+  "goalie_backup": false,
+  "goalie_elite": false,
+  "updated": "2026-12-14T00:13:17Z"
+ },
+ "COL": {
+  "roles": {
+   "Artturi Lehkonen": "L1",
+   "Brock Nelson": "L1",
+   "T.J. Hughes": "L1",
+   "Gabriel Landeskog": "L2",
+   "Nazem Kadri": "L2",
+   "Nicolas Roy": "L2",
+   "Jaden Schwartz": "L3",
+   "Fedor Svechkov": "L3",
+   "Martin Necas": "L3",
+   "Zachary L'Heureux": "L4",
+   "Parker Kelly": "L4",
+   "Logan O'Connor": "L4",
+   "Brett Kulak": "D1",
+   "Cale Makar": "D1",
+   "Devon Toews": "D2",
+   "Sam Malinski": "D2",
+   "Mike Reilly": "D3",
+   "Brent Burns": "D3"
+  },
+  "pp1": [
+   "Gabriel Landeskog",
+   "Nazem Kadri",
+   "Nicolas Roy",
+   "Cale Makar",
+   "Martin Necas"
+  ],
+  "goalie_backup": false,
+  "goalie_elite": false,
+  "updated": "2026-12-15T15:11:55Z"
+ },
+ "VAN": {
+  "roles": {
+   "Paul Cotter": "L1",
+   "Elias Pettersson": "L1",
+   "Brock Boeser": "L1",
+   "Liam Ohgren": "L2",
+   "Marco Rossi": "L2",
+   "Jonathan Lekkerimaki": "L2",
+   "Drew O'Connor": "L3",
+   "Ty Mueller": "L3",
+   "Linus Karlsson": "L3",
+   "Jacob Quillan": "L4",
+   "Chase Wouters": "L4",
+   "Brendan Gallagher": "L4",
+   "Elias Nils Pettersson": "D1",
+   "Filip Hronek": "D1",
+   "Jamie Oleksiak": "D2",
+   "Tom Willander": "D2",
+   "Kirill Kudryavtsev": "D3",
+   "Luke Schenn": "D3"
+  },
+  "pp1": [
+   "Jonathan Lekkerimaki",
+   "Marco Rossi",
+   "Brock Boeser",
+   "Filip Hronek",
+   "Elias Pettersson"
+  ],
+  "goalie_backup": false,
+  "goalie_elite": false,
+  "updated": "2026-12-15T15:14:43Z"
+ },
+ "ANA": {
+  "roles": {
+   "Anton Wahlberg": "L1",
+   "Leo Carlsson": "L1",
+   "Cutter Gauthier": "L1",
+   "Alex Killorn": "L2",
+   "Mikael Granlund": "L2",
+   "Beckett Sennecke": "L2",
+   "Jeff Malott": "L3",
+   "Ryan Poehling": "L3",
+   "Judd Caulfield": "L3",
+   "A.J. Greer": "L4",
+   "Nikita Nesterenko": "L4",
+   "Sam Colangelo": "L4",
+   "Jackson Lacombe": "D1",
+   "Ian Moore": "D1",
+   "Stian Solberg": "D2",
+   "Tristan Luneau": "D2",
+   "Pavel Mintyukov": "D3",
+   "Drew Helleson": "D3"
+  },
+  "pp1": [
+   "Beckett Sennecke",
+   "Leo Carlsson",
+   "Mikael Granlund",
+   "Jackson Lacombe",
+   "Cutter Gauthier"
+  ],
+  "goalie_backup": false,
+  "goalie_elite": false,
+  "updated": "2026-12-14T15:02:37Z"
+ },
+ "SJS": {
+  "roles": {
+   "Ivar Stenberg": "L1",
+   "Macklin Celebrini": "L1",
+   "Will Smith": "L1",
+   "Mason Marchment": "L2",
+   "Alexander Wennberg": "L2",
+   "Collin Graf": "L2",
+   "Cameron Lund": "L3",
+   "Michael Misa": "L3",
+   "Kiefer Sherwood": "L3",
+   "Barclay Goodrow": "L4",
+   "Zack Ostapchuk": "L4",
+   "Adam Gaudette": "L4",
+   "Darnell Nurse": "D1",
+   "Michael Kesselring": "D1",
+   "Sam Dickinson": "D2",
+   "Jacob Trouba": "D2",
+   "Dmitry Orlov": "D3",
+   "Luca Cagnoni": "D3"
+  },
+  "pp1": [
+   "Ivar Stenberg",
+   "Alexander Wennberg",
+   "Will Smith",
+   "Macklin Celebrini",
+   "Luca Cagnoni"
+  ],
+  "goalie_backup": false,
+  "goalie_elite": false,
+  "updated": "2026-12-15T15:15:30Z"
+ },
+ "VGK": {
+  "roles": {
+   "Ivan Barbashev": "L1",
+   "Jack Eichel": "L1",
+   "Mark Stone": "L1",
+   "Trevor Connelly": "L2",
+   "William Karlsson": "L2",
+   "Mitch Marner": "L2",
+   "Braeden Bowman": "L3",
+   "Tomas Hertl": "L3",
+   "Victor Olofsson": "L3",
+   "Raphael Lavoie": "L4",
+   "Nic Dowd": "L4",
+   "Marc Gatcomb": "L4",
+   "Brayden McNabb": "D1",
+   "Shea Theodore": "D1",
+   "Parker Wotherspoon": "D2",
+   "Rasmus Andersson": "D2",
+   "Jeremy Lauzon": "D3",
+   "Noah Hanifin": "D3"
+  },
+  "pp1": [
+   "Tomas Hertl",
+   "Jack Eichel",
+   "Mark Stone",
+   "Mitch Marner",
+   "Victor Olofsson"
+  ],
+  "goalie_backup": false,
+  "goalie_elite": false,
+  "updated": "2026-12-15T02:39:47Z"
+ }
+}
