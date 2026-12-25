@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_utc": "2026-12-24T11:21:34+00:00",
+ "date": "2026-12-25",
+ "generated_utc": "2026-12-25T11:27:08+00:00",
  "season": "20262027",
  "league_ga_pg": 3.175,
  "league_sa_pg": 27.27,
@@ -361,7 +361,7 @@
  },
  "players": [],
  "results_yesterday": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "games": []
  }
 }
